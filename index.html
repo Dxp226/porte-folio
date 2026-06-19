@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sawadogo Wendyam Damien — Ingénieur Électricien</title>
+  <meta name="description" content="Portfolio de Sawadogo Wendyam Damien, étudiant en Licence Électronique Électrotechnique Automatique, passionné par la transition énergétique et les systèmes électriques." />
+  <meta name="keywords" content="génie électrique, électrotechnique, automatique, ingénieur, portfolio, Burkina Faso, Maroc" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Particles background -->
+  <canvas id="particleCanvas"></canvas>
+
+  <!-- Navigation -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <span class="logo-initials">SWD</span>
+        <span class="logo-dot"></span>
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#accueil" class="nav-link active" id="nav-accueil">Accueil</a></li>
+        <li><a href="#apropos" class="nav-link" id="nav-apropos">À Propos</a></li>
+        <li><a href="#competences" class="nav-link" id="nav-competences">Compétences</a></li>
+        <li><a href="#projets" class="nav-link" id="nav-projets">Projets</a></li>
+        <li><a href="#experiences" class="nav-link" id="nav-experiences">Expériences</a></li>
+        <li><a href="#contact" class="nav-link" id="nav-contact">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section id="accueil" class="hero">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Disponible pour opportunités
+      </div>
+      <h1 class="hero-title">
+        <span class="hero-name">Sawadogo</span>
+        <span class="hero-name accent">Wendyam</span>
+        <span class="hero-name">Damien</span>
+      </h1>
+      <p class="hero-subtitle">
+        <span class="typed-text" id="typedText"></span>
+        <span class="cursor">|</span>
+      </p>
+      <p class="hero-desc">
+        Passionné par l'électronique, l'automatique et la <strong>transition énergétique</strong>.
+        Futur ingénieur dédié à la conception de systèmes électriques innovants et durables.
+      </p>
+      <div class="hero-cta">
+        <a href="#projets" class="btn btn-primary" id="hero-btn-projects">
+          <svg width="20" height="20" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-width="2" d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2M9 5a2 2 0 0 0 2 2h2a2 2 0 0 0 2-2M9 5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2"/></svg>
+          Voir mes projets
+        </a>
+        <a href="#contact" class="btn btn-outline" id="hero-btn-contact">
+          <svg width="20" height="20" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-width="2" d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5"/></svg>
+          Me contacter
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-card">
+          <span class="stat-number" data-target="5">0</span>
+          <span class="stat-label">Stages</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-card">
+          <span class="stat-number" data-target="2">0</span>
+          <span class="stat-label">Projets</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-card">
+          <span class="stat-number" data-target="4">0</span>
+          <span class="stat-label">Engagements</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="profile-container">
+        <div class="profile-ring ring-1"></div>
+        <div class="profile-ring ring-2"></div>
+        <div class="profile-ring ring-3"></div>
+        <img src="profil.jpg" alt="Sawadogo Wendyam Damien" class="profile-img" id="profileImg" />
+        <div class="profile-badge-float badge-elec">
+          <svg width="18" height="18" fill="none" viewBox="0 0 24 24"><path fill="currentColor" d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+          Électrotechnique
+        </div>
+        <div class="profile-badge-float badge-auto">
+          <svg width="18" height="18" fill="none" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3" fill="currentColor"/><path stroke="currentColor" stroke-width="2" d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg>
+          Automatique
+        </div>
+        <div class="profile-badge-float badge-mat">
+          <svg width="18" height="18" fill="none" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2" stroke="currentColor" stroke-width="2"/><path stroke="currentColor" stroke-width="2" d="M8 21h8M12 17v4"/></svg>
+          MATLAB
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator" id="scrollIndicator">
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- À PROPOS -->
+  <section id="apropos" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Qui suis-je ?</span>
+        <h2 class="section-title">À Propos <span class="accent">de Moi</span></h2>
+        <p class="section-subtitle">Étudiant passionné, leader associatif, et futur ingénieur en énergie</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-text-col">
+          <p class="about-text">
+            Étudiant en <strong>Licence Science et Technique</strong> spécialité Électronique, Électrotechnique et Automatique à la Faculté des Sciences et Techniques de Settat (Maroc), je suis animé par une passion profonde pour les systèmes électriques et la transition énergétique.
+          </p>
+          <p class="about-text">
+            Titulaire d'un <strong>DUT Génie Électrique</strong> obtenu avec <strong>mention Très Bien</strong> à l'EST de Dakhla, j'ai acquis une solide expérience à travers <strong>5 stages</strong> dans des entreprises et laboratoires reconnus : SONABEL (Burkina Faso), Groupe EM Énergie et le laboratoire LVTE/ASTI (Maroc).
+          </p>
+          <p class="about-text">
+            Au-delà de mes études, je m'implique activement dans la vie associative : Président fondateur du <em>Study Success Club</em>, Vice-Président de l'ADEID, et Secrétaire Général de l'AEBM section Dakhla.
+          </p>
+          <div class="about-tags">
+            <span class="tag">🔋 Énergie renouvelable</span>
+            <span class="tag">⚡ Réseaux électriques</span>
+            <span class="tag">🤖 Automatisation</span>
+            <span class="tag">♟️ Jeux d'échecs</span>
+            <span class="tag">📚 Lecture</span>
+            <span class="tag">🚀 Entrepreneuriat</span>
+          </div>
+        </div>
+        <div class="about-info-col">
+          <div class="info-cards">
+            <div class="info-card" id="info-location">
+              <div class="info-icon">📍</div>
+              <div>
+                <div class="info-label">Localisation</div>
+                <div class="info-value">Settat, Maroc</div>
+              </div>
+            </div>
+            <div class="info-card" id="info-edu">
+              <div class="info-icon">🎓</div>
+              <div>
+                <div class="info-label">Diplôme</div>
+                <div class="info-value">DUT Génie Électrique — Mention Très Bien</div>
+              </div>
+            </div>
+            <div class="info-card" id="info-bac">
+              <div class="info-icon">🏆</div>
+              <div>
+                <div class="info-label">Baccalauréat</div>
+                <div class="info-value">Série F3 Électrotechnique — Mention Bien</div>
+              </div>
+            </div>
+            <div class="info-card" id="info-lang">
+              <div class="info-icon">🌍</div>
+              <div>
+                <div class="info-label">Langues</div>
+                <div class="info-value">Français · Anglais · Moore</div>
+              </div>
+            </div>
+            <div class="info-card" id="info-origin">
+              <div class="info-icon">🌐</div>
+              <div>
+                <div class="info-label">Origine</div>
+                <div class="info-value">Burkina Faso 🇧🇫</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPÉTENCES -->
+  <section id="competences" class="section section-dark">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Expertise</span>
+        <h2 class="section-title">Mes <span class="accent">Compétences</span></h2>
+        <p class="section-subtitle">Un ensemble de compétences techniques et transversales forgées sur le terrain</p>
+      </div>
+      <div class="skills-grid">
+
+        <div class="skill-category-card" id="skill-elec">
+          <div class="skill-cat-icon">
+            <svg width="32" height="32" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-width="2" d="M13 2 3 14h9l-1 8 10-12h-9l1-8z" stroke-linejoin="round"/></svg>
+          </div>
+          <h3 class="skill-cat-title">Systèmes Électriques & Réseaux</h3>
+          <div class="skill-list">
+            <div class="skill-item">
+              <span class="skill-name">Distribution BT/HTA</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+            </div>
+            <div class="skill-item">
+              <span class="skill-name">Électrotechnique</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+            </div>
+            <div class="skill-item">
+              <span class="skill-name">Conception de circuits</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="82"></div></div>
+            </div>
+            <div class="skill-item">
+              <span class="skill-name">Plans CFO/CFA</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category-card" id="skill-auto">
+          <div class="skill-cat-icon">
+            <svg width="32" height="32" fill="none" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="2"/><path stroke="currentColor" stroke-width="2" d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg>
+          </div>
+          <h3 class="skill-cat-title">Automatique & Modélisation</h3>
+          <div class="skill-list">
+            <div class="skill-item">
+              <span class="skill-name">MATLAB / Simulink</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+            </div>
+            <div class="skill-item">
+              <span class="skill-name">Asservissement PID</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+            </div>
+            <div class="skill-item">
+              <span class="skill-name">Régulation</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
+            </div>
+            <div class="skill-item">
+              <span class="skill-name">FreeRTOS / Arduino</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category-card" id="skill-power">
+          <div class="skill-cat-icon">
+            <svg width="32" height="32" fill="none" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2" stroke="currentColor" stroke-width="2"/><path stroke="currentColor" stroke-width="2" d="M16 3H8M12 3v4M8 12h2M14 12h2M8 16h8"/></svg>
+          </div>
+          <h3 class="skill-cat-title">Électronique de Puissance</h3>
+          <div class="skill-list">
+            <div class="skill-item">
+              <span class="skill-name">Convertisseurs statiques</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+            </div>
+            <div class="skill-item">
+              <span class="skill-name">Machines électriques</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="82"></div></div>
+            </div>
+            <div class="skill-item">
+              <span class="skill-name">Commande de machines</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category-card" id="skill-tools">
+          <div class="skill-cat-icon">
+            <svg width="32" height="32" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-width="2" d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+          </div>
+          <h3 class="skill-cat-title">Outils & Logiciels</h3>
+          <div class="tools-badges">
+            <span class="tool-badge primary">AutoCAD Electrical</span>
+            <span class="tool-badge primary">Caneco</span>
+            <span class="tool-badge secondary">EasyEDA</span>
+            <span class="tool-badge secondary">Python</span>
+            <span class="tool-badge accent-badge">C++</span>
+            <span class="tool-badge accent-badge">Arduino</span>
+            <span class="tool-badge warning">Assembleur</span>
+            <span class="tool-badge warning">MATLAB</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Soft skills -->
+      <div class="soft-skills-section">
+        <h3 class="soft-skills-title">Qualités Personnelles</h3>
+        <div class="soft-skills-grid">
+          <div class="soft-skill-item" id="soft-1">
+            <div class="soft-icon">🎯</div>
+            <span>Rigoureux</span>
+          </div>
+          <div class="soft-skill-item" id="soft-2">
+            <div class="soft-icon">🧠</div>
+            <span>Esprit d'analyse</span>
+          </div>
+          <div class="soft-skill-item" id="soft-3">
+            <div class="soft-icon">🚀</div>
+            <span>Grande autonomie</span>
+          </div>
+          <div class="soft-skill-item" id="soft-4">
+            <div class="soft-icon">🤝</div>
+            <span>Leadership</span>
+          </div>
+          <div class="soft-skill-item" id="soft-5">
+            <div class="soft-icon">🔄</div>
+            <span>Polyvalent</span>
+          </div>
+          <div class="soft-skill-item" id="soft-6">
+            <div class="soft-icon">💡</div>
+            <span>Créativité</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJETS -->
+  <section id="projets" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Réalisations</span>
+        <h2 class="section-title">Mes <span class="accent">Projets</span></h2>
+        <p class="section-subtitle">Des projets académiques qui démontrent ma maîtrise des systèmes embarqués et de l'automatique</p>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card" id="project-1">
+          <div class="project-card-header">
+            <div class="project-icon-wrap">
+              <svg width="36" height="36" fill="none" viewBox="0 0 24 24"><rect x="2" y="3" width="4" height="4" fill="currentColor" rx="1"/><rect x="10" y="3" width="4" height="4" fill="currentColor" rx="1"/><rect x="18" y="3" width="4" height="4" fill="currentColor" rx="1"/><rect x="2" y="10" width="4" height="4" fill="currentColor" rx="1"/><rect x="10" y="10" width="4" height="4" fill="currentColor" rx="1"/><rect x="18" y="10" width="4" height="4" fill="currentColor" rx="1"/><rect x="2" y="17" width="4" height="4" fill="currentColor" rx="1"/><rect x="10" y="17" width="4" height="4" fill="currentColor" rx="1"/><rect x="18" y="17" width="4" height="4" fill="currentColor" rx="1"/></svg>
+            </div>
+            <div class="project-tags">
+              <span class="proj-tag">Arduino</span>
+              <span class="proj-tag">FreeRTOS</span>
+              <span class="proj-tag">Embarqué</span>
+            </div>
+          </div>
+          <h3 class="project-title">Gestion de Feux Tricolores 4 Voies</h3>
+          <p class="project-desc">
+            Système de contrôle intelligent de feux tricolores pour un carrefour à 4 voies gérant les flux véhicules et piétons. Utilisation d'Arduino avec FreeRTOS pour la gestion multitâche et communication série entre microcontrôleurs.
+          </p>
+          <div class="project-tech-list">
+            <span>⚡ Arduino</span>
+            <span>🔄 FreeRTOS</span>
+            <span>📡 Communication série</span>
+          </div>
+          <div class="project-highlights">
+            <div class="highlight">
+              <span class="highlight-num">4</span>
+              <span class="highlight-text">voies contrôlées</span>
+            </div>
+            <div class="highlight">
+              <span class="highlight-num">2</span>
+              <span class="highlight-text">microcontrôleurs</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" id="project-2">
+          <div class="project-card-header">
+            <div class="project-icon-wrap">
+              <svg width="36" height="36" fill="none" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="2"/><path stroke="currentColor" stroke-width="2" d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg>
+            </div>
+            <div class="project-tags">
+              <span class="proj-tag">MATLAB</span>
+              <span class="proj-tag">PID</span>
+              <span class="proj-tag">Simulink</span>
+            </div>
+          </div>
+          <h3 class="project-title">Asservissement Moteur à Courant Continu</h3>
+          <p class="project-desc">
+            Modélisation mathématique d'un moteur à courant continu et implémentation d'un système d'asservissement de vitesse par correcteur PID sous MATLAB/Simulink. Analyse des performances en régime transitoire et permanent.
+          </p>
+          <div class="project-tech-list">
+            <span>📊 MATLAB</span>
+            <span>🔧 Simulink</span>
+            <span>📐 Correcteur PID</span>
+          </div>
+          <div class="project-highlights">
+            <div class="highlight">
+              <span class="highlight-num">PID</span>
+              <span class="highlight-text">régulation</span>
+            </div>
+            <div class="highlight">
+              <span class="highlight-num">∞</span>
+              <span class="highlight-text">précision</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card project-card-wide" id="project-3">
+          <div class="project-card-header">
+            <div class="project-icon-wrap">
+              <svg width="36" height="36" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-width="2" d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline stroke="currentColor" stroke-width="2" points="9 22 9 12 15 12 15 22"/></svg>
+            </div>
+            <div class="project-tags">
+              <span class="proj-tag">AutoCAD</span>
+              <span class="proj-tag">CFO/CFA</span>
+              <span class="proj-tag">Stage</span>
+            </div>
+          </div>
+          <h3 class="project-title">Réalisation Électrique — Faculté Biomédicale UM6P Dakhla</h3>
+          <p class="project-desc">
+            Dans le cadre du stage de fin d'études chez Groupe EM Énergie, conception complète des installations électriques (CFO/CFA) de la faculté biomédicale de l'UM6P. Plans d'éclairage, zonage, contrôle d'accès, vidéosurveillance, détection incendie, pré-câblage informatique et réseau Wi-Fi.
+          </p>
+          <div class="project-tech-list">
+            <span>🏗️ AutoCAD Electrical</span>
+            <span>💡 Plans d'éclairage</span>
+            <span>🔒 Contrôle d'accès</span>
+            <span>📹 Vidéosurveillance</span>
+            <span>🌐 Réseau Wi-Fi</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPÉRIENCES -->
+  <section id="experiences" class="section section-dark">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Parcours</span>
+        <h2 class="section-title">Expériences & <span class="accent">Formation</span></h2>
+        <p class="section-subtitle">Un parcours enrichissant entre le Burkina Faso et le Maroc</p>
+      </div>
+
+      <div class="timeline-tabs">
+        <button class="timeline-tab active" data-tab="experiences" id="tab-exp">Expériences</button>
+        <button class="timeline-tab" data-tab="formation" id="tab-form">Formation</button>
+        <button class="timeline-tab" data-tab="associatif" id="tab-assoc">Associatif</button>
+      </div>
+
+      <div class="timeline-container" id="tab-content-experiences">
+        <div class="timeline">
+
+          <!-- STAGE LABO — LE PLUS RÉCENT -->
+          <div class="timeline-item timeline-item-featured" id="exp-labo">
+            <div class="timeline-dot timeline-dot-labo"></div>
+            <div class="timeline-content timeline-content-featured">
+              <div class="timeline-header-row">
+                <div class="timeline-date">Avr — Juin 2026 · 2 mois</div>
+                <span class="timeline-badge-new">Récent</span>
+              </div>
+              <h3 class="timeline-title">Stage de Laboratoire</h3>
+              <div class="timeline-company">
+                <svg width="16" height="16" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-width="2" d="M9 3H5a2 2 0 0 0-2 2v4m6-6h10a2 2 0 0 1 2 2v4M9 3v18m0 0h10a2 2 0 0 0 2-2v-4M9 21H5a2 2 0 0 1-2-2v-4m0 0h18"/></svg>
+                Laboratoire LVTE/ASTI — Settat, Maroc 🇲🇦
+              </div>
+              <p class="timeline-labo-full">Laboratoire de Veille pour les Technologies Emergentes / Analyse des Systèmes et Traitement de l'Information</p>
+              <p class="timeline-subject">📋 Sujet : <em>Compensation harmonique dans les réseaux à trois fils : Apport de la commande en repère synchrone pour le filtre actif</em></p>
+              <ul class="timeline-list">
+                <li>Étude, modélisation et commande d'un <strong>Filtre Actif Parallèle (FAP)</strong> en repère dq (Park)</li>
+                <li>Modélisation mathématique du FAP et de son environnement réseau</li>
+                <li>Développement de la stratégie de commande en repère de Park (dq) pour l'extraction précise des courants de référence</li>
+                <li>Simulation sous <strong>MATLAB/Simulink</strong> — analyse des performances et réduction du <strong>THD</strong></li>
+              </ul>
+              <div class="timeline-footer-row">
+                <div class="timeline-tags">
+                  <span>MATLAB/Simulink</span><span>Repère dq</span><span>Filtre Actif</span><span>THD</span><span>Harmoniques</span>
+                </div>
+                <a href="SAWADOGO_WENDYAM_DAMIEN_2026.pdf" target="_blank" class="btn-pdf" id="btn-rapport-labo">
+                  <svg width="16" height="16" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-width="2" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline stroke="currentColor" stroke-width="2" points="14 2 14 8 20 8"/><line stroke="currentColor" stroke-width="2" x1="16" y1="13" x2="8" y2="13"/><line stroke="currentColor" stroke-width="2" x1="16" y1="17" x2="8" y2="17"/><polyline stroke="currentColor" stroke-width="2" points="10 9 9 9 8 9"/></svg>
+                  Voir le rapport
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item" id="exp-1">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-date">Avr — Juin 2025 · 2 mois</div>
+              <h3 class="timeline-title">Stage de Fin d'Études (DUT)</h3>
+              <div class="timeline-company">
+                <svg width="16" height="16" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-width="2" d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+                Groupe EM Énergie — Dakhla, Maroc
+              </div>
+              <p class="timeline-desc">Étude de réalisation électrique CFO/CFA de la faculté biomédicale de l'UM6P. Conception des plans d'éclairage, zonage, contrôle d'accès, vidéosurveillance, détection incendie, pré-câblage informatique et réseau Wi-Fi.</p>
+              <div class="timeline-tags">
+                <span>AutoCAD</span><span>CFO/CFA</span><span>Réseau Wi-Fi</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item" id="exp-2">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-date">Juin — Juil 2024 · 1 mois</div>
+              <h3 class="timeline-title">Stage d'Initiation</h3>
+              <div class="timeline-company">
+                <svg width="16" height="16" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-width="2" d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+                ELECNEXT S.a.r.l — Laâyoune, Maroc
+              </div>
+              <p class="timeline-desc">Réaménagement du réseau basse tension d'un quartier de Laâyoune. Étude technique du réseau BT et élaboration du nouveau schéma de distribution. Raccordement au poste BT.</p>
+              <div class="timeline-tags">
+                <span>Réseau BT</span><span>Schéma distribution</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item" id="exp-3">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-date">Juin — Août 2022 · 2 mois</div>
+              <h3 class="timeline-title">Stage Technique</h3>
+              <div class="timeline-company">
+                <svg width="16" height="16" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-width="2" d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+                SONABEL — Ouagadougou, Burkina Faso 🇧🇫
+              </div>
+              <p class="timeline-desc">Étude et assistance technique pour l'installation des compteurs électriques et des transformateurs d'intensité.</p>
+              <div class="timeline-tags">
+                <span>Compteurs</span><span>Transformateurs</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item" id="exp-4">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-date">Juil — Oct 2021 · 3 mois</div>
+              <h3 class="timeline-title">Stage Opérationnel</h3>
+              <div class="timeline-company">
+                <svg width="16" height="16" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-width="2" d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+                SONABEL — Ouagadougou, Burkina Faso 🇧🇫
+              </div>
+              <p class="timeline-desc">Participation aux opérations de dépannage des installations électriques en Haute Tension "A" et en Basse Tension.</p>
+              <div class="timeline-tags">
+                <span>HTA</span><span>Basse Tension</span><span>Dépannage</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="timeline-container hidden" id="tab-content-formation">
+        <div class="timeline">
+
+          <div class="timeline-item" id="form-1">
+            <div class="timeline-dot dot-edu"></div>
+            <div class="timeline-content">
+              <div class="timeline-date">2025 — 2026 (En cours)</div>
+              <h3 class="timeline-title">Licence Science et Technique (LST)</h3>
+              <div class="timeline-company">
+                <svg width="16" height="16" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-width="2" d="M22 10v6M2 10l10-5 10 5-10 5z"/><path stroke="currentColor" stroke-width="2" d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+                FST Settat — Maroc
+              </div>
+              <p class="timeline-desc">Spécialité : Électronique, Électrotechnique, Automatique (EEA). Formation avancée en systèmes complexes, électronique de puissance et automatisation.</p>
+              <div class="timeline-tags">
+                <span>🏅 Mention Bien</span><span>EEA</span><span>En cours</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item" id="form-2">
+            <div class="timeline-dot dot-edu"></div>
+            <div class="timeline-content">
+              <div class="timeline-date">2023 — 2025</div>
+              <h3 class="timeline-title">DUT Génie Électrique</h3>
+              <div class="timeline-company">
+                <svg width="16" height="16" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-width="2" d="M22 10v6M2 10l10-5 10 5-10 5z"/><path stroke="currentColor" stroke-width="2" d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+                EST Dakhla — Maroc
+              </div>
+              <p class="timeline-desc">Formation en génie électrique comprenant l'électrotechnique, l'électronique de puissance, l'automatique et l'informatique industrielle.</p>
+              <div class="timeline-tags">
+                <span>🥇 Mention Très Bien</span><span>Génie Électrique</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item" id="form-3">
+            <div class="timeline-dot dot-edu"></div>
+            <div class="timeline-content">
+              <div class="timeline-date">2022 — 2023</div>
+              <h3 class="timeline-title">Baccalauréat Série F3 — Électrotechnique</h3>
+              <div class="timeline-company">
+                <svg width="16" height="16" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-width="2" d="M22 10v6M2 10l10-5 10 5-10 5z"/><path stroke="currentColor" stroke-width="2" d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+                CEFISE — Ouagadougou, Burkina Faso 🇧🇫
+              </div>
+              <p class="timeline-desc">Baccalauréat technique spécialité Électrotechnique. Formation théorique et pratique aux fondamentaux de l'électrotechnique et des installations électriques.</p>
+              <div class="timeline-tags">
+                <span>🏅 Mention Bien</span><span>Électrotechnique</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item" id="form-4">
+            <div class="timeline-dot dot-edu"></div>
+            <div class="timeline-content">
+              <div class="timeline-date">2020 — 2022</div>
+              <h3 class="timeline-title">Brevet d'Étude Professionnelle (BEP)</h3>
+              <div class="timeline-company">
+                <svg width="16" height="16" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-width="2" d="M22 10v6M2 10l10-5 10 5-10 5z"/><path stroke="currentColor" stroke-width="2" d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+                Lycée Professionnel Dr Bruno Buchwieser (LPBB) — Burkina Faso 🇧🇫
+              </div>
+              <p class="timeline-desc">Brevet professionnel spécialité Électrotechnique. Acquisition des bases solides en installations électriques, schémas et matériels électrotechniques.</p>
+              <div class="timeline-tags">
+                <span>Électrotechnique</span><span>Formation professionnelle</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item" id="form-5">
+            <div class="timeline-dot dot-edu"></div>
+            <div class="timeline-content">
+              <div class="timeline-date">2016 — 2020</div>
+              <h3 class="timeline-title">Certificat d'Aptitude Professionnelle (CAP)</h3>
+              <div class="timeline-company">
+                <svg width="16" height="16" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-width="2" d="M22 10v6M2 10l10-5 10 5-10 5z"/><path stroke="currentColor" stroke-width="2" d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+                Lycée Professionnel Dr Bruno Buchwieser (LPBB) — Burkina Faso 🇧🇫
+              </div>
+              <p class="timeline-desc">Premier diplôme professionnel spécialité Électromécanique. Formation aux fondamentaux de la mécanique et de l'électricité industrielle, maintenance et dépannage des équipements.</p>
+              <div class="timeline-tags">
+                <span>Électromécanique</span><span>Maintenance</span><span>Industrie</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="timeline-container hidden" id="tab-content-associatif">
+        <div class="assoc-grid">
+
+          <div class="assoc-card" id="assoc-1">
+            <div class="assoc-icon">👑</div>
+            <h3>Président Fondateur</h3>
+            <p class="assoc-org">Study Success Club — EST Dakhla</p>
+            <p class="assoc-period">2024 — 2025</p>
+            <p class="assoc-desc">Création et présidence d'un club dédié à l'excellence académique et à l'entraide entre étudiants.</p>
+          </div>
+
+          <div class="assoc-card" id="assoc-2">
+            <div class="assoc-icon">🏛️</div>
+            <h3>Vice-Président</h3>
+            <p class="assoc-org">ADEID — Dakhla</p>
+            <p class="assoc-period">2023 — 2025</p>
+            <p class="assoc-desc">Amicale des Étudiants Internationaux de Dakhla. Coordination des activités et représentation des étudiants internationaux.</p>
+          </div>
+
+          <div class="assoc-card" id="assoc-3">
+            <div class="assoc-icon">✍️</div>
+            <h3>Secrétaire Général</h3>
+            <p class="assoc-org">AEBM — Section Dakhla</p>
+            <p class="assoc-period">2024 — 2025</p>
+            <p class="assoc-desc">Association des Étudiants et Stagiaires Burkinabè au Maroc. Gestion administrative et coordination des activités de la section.</p>
+          </div>
+
+          <div class="assoc-card" id="assoc-4">
+            <div class="assoc-icon">📋</div>
+            <h3>Responsable de Classe</h3>
+            <p class="assoc-org">EST Dakhla</p>
+            <p class="assoc-period">2024 — 2025</p>
+            <p class="assoc-desc">Interface entre les étudiants et l'administration. Organisation et coordination de la vie de classe.</p>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Me rejoindre</span>
+        <h2 class="section-title">Entrons en <span class="accent">Contact</span></h2>
+        <p class="section-subtitle">Ouvert aux opportunités de stage, d'emploi et de collaboration</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info-col">
+          <div class="contact-card" id="contact-email">
+            <div class="contact-card-icon">
+              <svg width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-width="2" d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline stroke="currentColor" stroke-width="2" points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div>
+              <div class="contact-label">Email</div>
+              <a href="mailto:Dsawadogow816@gmail.com" class="contact-value">Dsawadogow816@gmail.com</a>
+            </div>
+          </div>
+
+          <div class="contact-card" id="contact-phone">
+            <div class="contact-card-icon">
+              <svg width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-width="2" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.18h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.29 6.29l1.27-.95a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <div>
+              <div class="contact-label">Téléphone</div>
+              <a href="tel:+212691762096" class="contact-value">+212 691-762096</a>
+            </div>
+          </div>
+
+          <div class="contact-card" id="contact-loc">
+            <div class="contact-card-icon">
+              <svg width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-width="2" d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3" stroke="currentColor" stroke-width="2"/></svg>
+            </div>
+            <div>
+              <div class="contact-label">Adresse</div>
+              <span class="contact-value">Rue Serjane Omar, Smaala — Settat, Maroc</span>
+            </div>
+          </div>
+
+          <div class="availability-badge">
+            <span class="avail-dot"></span>
+            <div>
+              <strong>Disponible</strong> pour opportunités professionnelles
+              <div style="font-size:0.8rem;opacity:0.7;margin-top:2px;">Stages · Emploi · Projets</div>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm" onsubmit="handleFormSubmit(event)">
+          <div class="form-group">
+            <label for="contactName" class="form-label">Votre nom</label>
+            <input type="text" id="contactName" name="name" class="form-input" placeholder="Jean Dupont" required />
+          </div>
+          <div class="form-group">
+            <label for="contactEmail" class="form-label">Votre email</label>
+            <input type="email" id="contactEmail" name="email" class="form-input" placeholder="jean@exemple.com" required />
+          </div>
+          <div class="form-group">
+            <label for="contactSubject" class="form-label">Sujet</label>
+            <input type="text" id="contactSubject" name="subject" class="form-input" placeholder="Proposition de stage / collaboration..." required />
+          </div>
+          <div class="form-group">
+            <label for="contactMessage" class="form-label">Message</label>
+            <textarea id="contactMessage" name="message" class="form-textarea" rows="5" placeholder="Dites-moi en quoi je puis vous être utile..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+            <svg width="20" height="20" fill="none" viewBox="0 0 24 24"><line stroke="currentColor" stroke-width="2" x1="22" y1="2" x2="11" y2="13"/><polygon stroke="currentColor" stroke-width="2" points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            Envoyer le message
+          </button>
+          <div id="formSuccess" class="form-success hidden">
+            ✅ Message envoyé avec succès ! Je vous répondrai rapidement.
+          </div>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-logo">
+        <span class="logo-initials">SWD</span>
+        <span class="footer-name">Sawadogo Wendyam Damien</span>
+      </div>
+      <p class="footer-tagline">Ingénieur en devenir · Passionné d'énergie · Leader associatif</p>
+      <div class="footer-links">
+        <a href="#accueil">Accueil</a>
+        <a href="#apropos">À Propos</a>
+        <a href="#competences">Compétences</a>
+        <a href="#projets">Projets</a>
+        <a href="#experiences">Expériences</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Sawadogo Wendyam Damien. Tous droits réservés.</p>
+        <p class="footer-made">Conçu avec ❤️ pour l'excellence</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
